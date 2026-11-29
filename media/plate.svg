@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300" role="img">
+  <rect width="420" height="300" fill="#ffffff"/>
+  <circle cx="150" cy="150" r="130" fill="#e6e6e6"/>
+  <circle cx="150" cy="150" r="112" fill="#ffffff"/>
+  <path d="M150 150 L150 38 A112 112 0 0 0 150 262 Z" fill="#5fae6e"/>
+  <path d="M150 150 L150 38 A112 112 0 0 1 262 150 Z" fill="#d9822b"/>
+  <path d="M150 150 L262 150 A112 112 0 0 1 150 262 Z" fill="#c9a227"/>
+  <g font-family="Arial, sans-serif" font-weight="bold" font-size="15" fill="#ffffff" text-anchor="middle">
+    <text x="100" y="146">Fruits &amp;</text><text x="100" y="166">Vegetables</text>
+    <text x="198" y="108">Protein</text>
+    <text x="198" y="206">Grains</text>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="15" fill="#0f1a14">
+    <text x="295" y="110">1/2 produce</text>
+    <text x="295" y="140">1/4 protein</text>
+    <text x="295" y="170">1/4 whole grains</text>
+    <text x="295" y="200">+ water</text>
+  </g>
+  <rect x="300" y="215" width="22" height="50" rx="5" fill="#8fd3f0"/>
+</svg>

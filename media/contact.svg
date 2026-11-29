@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260" role="img">
+  <rect width="360" height="260" fill="#e8f4ec"/>
+  <rect x="50" y="40" width="260" height="170" rx="12" fill="#ffffff" stroke="#1e7b4f" stroke-width="6"/>
+  <path d="M56 50 L180 140 L304 50" fill="none" stroke="#1e7b4f" stroke-width="6" stroke-linejoin="round"/>
+  <circle cx="290" cy="200" r="40" fill="#f2a541"/>
+  <text x="290" y="212" font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="#0f1a14" text-anchor="middle">FC</text>
+</svg>

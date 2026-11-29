@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 260" role="img">
+  <rect width="480" height="260" rx="14" fill="#f6faf7" stroke="#cfe8d9" stroke-width="4"/>
+  <rect width="480" height="50" rx="14" fill="#1e7b4f"/>
+  <rect y="30" width="480" height="20" fill="#1e7b4f"/>
+  <g font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="middle">
+    <text x="40" y="32">MON</text><text x="106" y="32">TUE</text><text x="172" y="32">WED</text>
+    <text x="238" y="32">THU</text><text x="304" y="32">FRI</text><text x="370" y="32">SAT</text><text x="436" y="32">SUN</text>
+  </g>
+  <g fill="#ffffff" stroke="#cfe8d9" stroke-width="2">
+    <rect x="12" y="66" width="56" height="170" rx="8"/><rect x="78" y="66" width="56" height="170" rx="8"/>
+    <rect x="144" y="66" width="56" height="170" rx="8"/><rect x="210" y="66" width="56" height="170" rx="8"/>
+    <rect x="276" y="66" width="56" height="170" rx="8"/><rect x="342" y="66" width="56" height="170" rx="8"/>
+    <rect x="408" y="66" width="56" height="170" rx="8"/>
+  </g>
+  <g fill="#1e7b4f">
+    <rect x="20" y="80" width="40" height="70" rx="6"/>
+    <rect x="152" y="80" width="40" height="80" rx="6"/>
+  </g>
+  <g fill="#f2a541">
+    <rect x="86" y="80" width="40" height="80" rx="6"/>
+    <rect x="284" y="80" width="40" height="55" rx="6"/>
+  </g>
+  <rect x="218" y="80" width="40" height="25" rx="6" fill="#cfe8d9"/>
+  <rect x="350" y="80" width="40" height="45" rx="6" fill="#8fc7a5"/>
+  <rect x="416" y="80" width="40" height="45" rx="6" fill="#8fc7a5"/>
+  <g stroke="#ffffff" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M30 115 l8 8 l14 -16"/><path d="M96 120 l8 8 l14 -16"/><path d="M162 120 l8 8 l14 -16"/><path d="M294 107 l8 8 l14 -16"/>
+  </g>
+</svg>
