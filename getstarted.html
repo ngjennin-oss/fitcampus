@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-N9TJ55J4"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+    </script>
+    <title>FitCampus :: Get Started</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Request a free four-week starter fitness plan built around your goals, experience level, and class schedule.">
+    <meta name="keywords" content="free workout plan, starter plan, fitness goals, college students, beginner fitness">
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="fitcampus.css">
+</head>
+<body>
+    <div id="wrapper">
+        <header>
+            <a href="index.html" class="logo">
+                <span class="logo-mark">FC</span>
+                <span class="logo-text">FitCampus</span>
+            </a>
+            <p class="tagline">Beginner fitness for busy college students</p>
+        </header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="workouts.html">Workouts</a></li>
+                <li><a href="nutrition.html">Nutrition</a></li>
+                <li><a href="getstarted.html" class="current">Get Started</a></li>
+                <li><a href="contact.html">About/Contact</a></li>
+            </ul>
+        </nav>
+        <main>
+            <div id="hero" class="hero-start">
+                <h1 class="hero-title">Get Your Free Starter Plan</h1>
+                <p class="hero-text">Tell us about your goals and schedule, and we will build a plan that fits your week.</p>
+            </div>
+
+            <div class="split">
+                <div>
+                    <h2>How It Works</h2>
+                    <p>Starting a fitness routine is easier when the plan is built around you. Fill out the short form below with your main goal, your experience level, and how many days you can work out each week. FitCampus will use your answers to put together a free four-week starter plan with workouts that fit between your classes and simple meal ideas for a student budget.</p>
+                    <ol>
+                        <li>Fill out the form below. It takes about two minutes.</li>
+                        <li>Get your personalized four-week starter plan by email.</li>
+                        <li>Follow the plan, then come back for the next level.</li>
+                    </ol>
+                </div>
+                <figure>
+                    <img src="media/clipboard.svg" alt="Clipboard with a FitCampus starter plan checklist, with three of four steps checked off" width="300" height="340">
+                </figure>
+            </div>
+
+            <form action="#" method="get" class="plan-form">
+                <fieldset>
+                    <legend>About You</legend>
+                    <label for="fullname">Full name</label>
+                    <input type="text" id="fullname" name="fullname" autocomplete="name" required>
+
+                    <label for="email">ASU email</label>
+                    <input type="email" id="email" name="email" autocomplete="email" placeholder="asurite@asu.edu" required>
+
+                    <label for="year">Year in school</label>
+                    <select id="year" name="year">
+                        <option value="freshman">Freshman</option>
+                        <option value="sophomore">Sophomore</option>
+                        <option value="junior">Junior</option>
+                        <option value="senior">Senior</option>
+                        <option value="graduate">Graduate student</option>
+                    </select>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Your Goals</legend>
+                    <label for="goal">Main fitness goal</label>
+                    <select id="goal" name="goal" required>
+                        <option value="">Choose a goal</option>
+                        <option value="strength">Build strength</option>
+                        <option value="weightloss">Lose weight</option>
+                        <option value="energy">Have more energy</option>
+                        <option value="stress">Manage stress</option>
+                        <option value="habits">Build healthy habits</option>
+                    </select>
+
+                    <p class="field-label">Experience level</p>
+                    <div class="radio-group">
+                        <input type="radio" id="exp-new" name="experience" value="new" checked>
+                        <label for="exp-new">Brand new to exercise</label>
+                        <input type="radio" id="exp-some" name="experience" value="some">
+                        <label for="exp-some">Some experience</label>
+                        <input type="radio" id="exp-return" name="experience" value="returning">
+                        <label for="exp-return">Getting back into it</label>
+                    </div>
+
+                    <label for="days">Days per week you can work out</label>
+                    <input type="number" id="days" name="days" min="1" max="7" value="3">
+
+                    <label for="location">Where will you work out?</label>
+                    <select id="location" name="location">
+                        <option value="dorm">Dorm room</option>
+                        <option value="gym">Campus rec center</option>
+                        <option value="both">Both</option>
+                    </select>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Anything Else?</legend>
+                    <label for="questions">Questions or injuries we should know about</label>
+                    <textarea id="questions" name="questions" rows="4"></textarea>
+
+                    <div class="check-row">
+                        <input type="checkbox" id="tips" name="tips" value="yes">
+                        <label for="tips">Send me weekly fitness and nutrition tips</label>
+                    </div>
+                </fieldset>
+
+                <input type="submit" value="Send My Starter Plan" class="button">
+            </form>
+        </main>
+        <footer>
+            <p class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="workouts.html">Workouts</a>
+                <a href="nutrition.html">Nutrition</a>
+                <a href="getstarted.html">Get Started</a>
+                <a href="contact.html">About/Contact</a>
+            </p>
+            <p>Questions? Email <a href="mailto:ngjennin@asu.edu">ngjennin@asu.edu</a> &middot; Trusted guidance: <a href="https://www.cdc.gov/physical-activity-basics/">CDC Physical Activity Basics</a></p>
+            <p>Copyright &copy; 2026 FitCampus &middot; Nash Jennings</p>
+        </footer>
+    </div>
+</body>
+</html>
